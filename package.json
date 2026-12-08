@@ -17,6 +17,6 @@
     "verify:links": "node scripts/check-links.mjs"
   },
   "devDependencies": {
-    "wrangler": "^4.162.0"
+    "wrangler": "^4.171.1"
   }
 }

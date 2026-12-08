@@ -6,7 +6,7 @@ All notable changes to AmazoniaDB are documented here. Loosely follows [Keep a C
 
 ### Changed
 - Upgraded the Cartographic Basin Explorer map to Natural Earth 110m geometry and added an interactive Pan-Amazon subsetting helper for global datasets (`#12`)
-- Updated `wrangler` to `4.162.0` (resolving transitive `undici` and `sharp` security advisories) and `actions/setup-node` to `v7.1.0`
+- Updated `wrangler` to `^4.171.1` (resolving transitive `undici` and `sharp` security advisories) and `actions/setup-node` to `v7.1.0`
 
 ## [1.13.0] — 2026-11-16
 
